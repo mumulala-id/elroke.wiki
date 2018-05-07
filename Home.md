@@ -1,7 +1,7 @@
 Welcome to the elroke wiki!
+![](http://images2.imagebam.com/cb/1a/a6/f73fb5849584554.png)
 
 
-![](http://thumbs2.imagebam.com/a9/9d/07/f73fb5849584554.jpg)
 
 
 
