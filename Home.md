@@ -1,6 +1,7 @@
 Welcome to the elroke wiki!
+![](http://thumbs2.imagebam.com/a9/9d/07/f73fb5849584554.jpg)
 
-![](<a href="http://www.imagebam.com/image/f73fb5849584554" target="_blank"><img src="http://thumbs2.imagebam.com/a9/9d/07/f73fb5849584554.jpg" alt="imagebam.com"></a>)
+
 
 Depend : 
 * libvlc
