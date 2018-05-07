@@ -4,6 +4,6 @@ Welcome to the elroke wiki!
 
 
 Depend : 
-libvlc
-qt5-webkit
-youtube-dl
+* libvlc
+* qt5-webkit
+* youtube-dl
